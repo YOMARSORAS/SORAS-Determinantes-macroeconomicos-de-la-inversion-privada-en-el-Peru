@@ -72,7 +72,9 @@ window.CONTENIDO = {
     {
       id: "antecedentes", titulo: "Antecedentes", icono: "lista",
       texto: [
-        "Resume aquí lo que encontraron los estudios de 2022 a 2026: qué variable estudiaron, en qué país, con qué método y qué signo obtuvieron. La lista completa está en la sección Referencias.",
+        "Los estudios de 2022 a 2026 encuentran un efecto de la tasa de interés más débil del que predice la teoría. En Sudáfrica no fue significativa en el largo plazo (Maluleke et al., 2023) y, con datos de empresas de seis países latinoamericanos, la respuesta de la inversión a un choque monetario resultó pequeña (Menezes, 2026). Para el Perú, el traspaso de la tasa de referencia a los préstamos a empresas es bajo cuando la tasa se mantiene estable (Bendezu y Rodríguez, 2026).",
+        "Con el tipo de cambio la evidencia es más fuerte, aunque no uniforme. Banerjee et al. (2022) muestran, para 16 economías, que una depreciación reduce la inversión a través del endeudamiento de las empresas, sobre todo en los países emergentes. Dung et al. (2026), en cambio, hallan que en América Latina una moneda más débil parece estimularla.",
+        "La incertidumbre reduce la inversión en casi todos los estudios (Mumtaz y Ruch, 2023; Aldawsari, 2024; Alvarado y Rodríguez, 2024), y el ciclo peruano depende mucho de los precios externos (Guevara et al., 2024). Ninguno de estos trabajos mide las expectativas con las respuestas de las propias empresas, como se hace aquí con la encuesta del BCRP. La lista completa está en la sección Referencias.",
       ],
       figuras: [], tablas: [],
     },
@@ -104,7 +106,10 @@ window.CONTENIDO = {
     {
       id: "conclusiones", titulo: "Conclusiones", icono: "check",
       texto: [
-        "Escribe aquí una conclusión por hipótesis y una sobre el objetivo general, igual que en tu artículo.",
+        "El objetivo se cumplió con una base propia construida mediante API y web scraping. La inversión privada del Perú responde más al tipo de cambio y a los términos de intercambio que al costo del crédito en soles.",
+        "H1: no hay evidencia de que una tasa corporativa más alta reduzca la inversión en el largo plazo; el efecto tiene el signo esperado, pero es pequeño e impreciso. H2: una depreciación del sol reduce la inversión en el largo plazo, aunque el efecto pierde fuerza en 2010-2025.",
+        "H3: las expectativas no cambian el nivel de largo plazo de la inversión, pero se adelantan a ella y la impulsan en el corto plazo. H4: existe un equilibrio de largo plazo, y la inversión corrige poco a poco sus desviaciones.",
+        "Mantener un tipo de cambio estable y reducir la deuda de las empresas en dólares puede favorecer la inversión tanto como bajar la tasa de interés.",
       ],
       figuras: [], tablas: [],
     },
